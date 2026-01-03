@@ -1,2 +1,3 @@
 # ml-experiments
 # 2026-01-02: Simplify config loading
+# 2026-01-03: Add docstrings to utility functions
