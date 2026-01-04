@@ -1,2 +1,3 @@
 # ml-experiments
 # 2026-01-04: Fix seed for reproducibility
+# 2026-01-04: Extract config into dataclass
