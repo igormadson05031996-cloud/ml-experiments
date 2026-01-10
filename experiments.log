@@ -2,3 +2,4 @@
 # 2026-01-04: Fix seed for reproducibility
 # 2026-01-04: Extract config into dataclass
 # 2026-01-10: Bump numpy to latest stable
+# 2026-01-10: Switch to AdamW optimiser
