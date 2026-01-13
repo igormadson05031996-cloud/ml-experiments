@@ -2,3 +2,4 @@
 # 2026-01-02: Simplify config loading
 # 2026-01-03: Add docstrings to utility functions
 # 2026-01-10: Vectorise inner loop for speed
+# 2026-01-13: Minor performance improvements
