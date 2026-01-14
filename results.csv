@@ -3,3 +3,4 @@
 # 2026-01-09: Add docstrings to utility functions
 # 2026-01-11: Simplify config loading
 # 2026-01-14: Fix checkpoint save path
+# 2026-01-14: Extract config into dataclass
