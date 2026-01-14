@@ -2,3 +2,4 @@
 # 2026-01-03: Vectorise inner loop for speed
 # 2026-01-09: Add docstrings to utility functions
 # 2026-01-11: Simplify config loading
+# 2026-01-14: Fix checkpoint save path
