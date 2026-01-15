@@ -2,3 +2,4 @@
 # 2026-01-09: Extract config into dataclass
 # 2026-01-09: Fix gradient accumulation bug
 # 2026-01-15: Add progress bar to training loop
+# 2026-01-15: Extract config into dataclass
