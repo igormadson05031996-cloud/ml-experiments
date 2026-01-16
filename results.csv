@@ -5,3 +5,4 @@
 # 2026-01-14: Fix checkpoint save path
 # 2026-01-14: Extract config into dataclass
 # 2026-01-16: Reduce memory usage in forward pass
+# 2026-01-16: Add early stopping to trainer
