@@ -4,3 +4,4 @@
 # 2026-01-15: Add progress bar to training loop
 # 2026-01-15: Extract config into dataclass
 # 2026-01-16: Fix edge case in data preprocessing
+# 2026-01-18: Update dependencies
