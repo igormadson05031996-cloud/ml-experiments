@@ -9,3 +9,4 @@
 # 2026-01-17: Cache tokenised dataset to disk
 # 2026-01-20: Fix checkpoint save path
 # 2026-01-21: Fix checkpoint save path
+# 2026-01-23: Update dependencies
