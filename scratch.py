@@ -4,3 +4,4 @@
 # 2026-01-10: Vectorise inner loop for speed
 # 2026-01-13: Minor performance improvements
 # 2026-01-18: Fix gradient accumulation bug
+# 2026-01-23: Log validation metrics per epoch
