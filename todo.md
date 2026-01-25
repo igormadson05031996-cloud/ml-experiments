@@ -8,3 +8,4 @@
 # 2026-01-19: Fix gradient accumulation bug
 # 2026-01-25: Add docstrings to utility functions
 # 2026-01-25: Add unit tests for tokenizer
+# 2026-01-25: Add baseline evaluation script
