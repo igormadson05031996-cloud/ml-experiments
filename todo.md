@@ -6,3 +6,4 @@
 # 2026-01-16: Fix edge case in data preprocessing
 # 2026-01-18: Update dependencies
 # 2026-01-19: Fix gradient accumulation bug
+# 2026-01-25: Add docstrings to utility functions
