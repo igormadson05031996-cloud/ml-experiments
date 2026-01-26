@@ -9,3 +9,4 @@
 # 2026-01-25: Add docstrings to utility functions
 # 2026-01-25: Add unit tests for tokenizer
 # 2026-01-25: Add baseline evaluation script
+# 2026-01-26: Cache tokenised dataset to disk
