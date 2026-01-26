@@ -4,3 +4,4 @@
 # 2026-01-20: Vectorise inner loop for speed
 # 2026-01-22: Fix seed for reproducibility
 # 2026-01-23: Add progress bar to training loop
+# 2026-01-26: Add unit tests for tokenizer
