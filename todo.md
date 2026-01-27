@@ -10,3 +10,4 @@
 # 2026-01-25: Add unit tests for tokenizer
 # 2026-01-25: Add baseline evaluation script
 # 2026-01-26: Cache tokenised dataset to disk
+# 2026-01-27: Minor performance improvements
