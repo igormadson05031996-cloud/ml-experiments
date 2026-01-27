@@ -5,3 +5,4 @@
 # 2026-01-22: Fix seed for reproducibility
 # 2026-01-23: Add progress bar to training loop
 # 2026-01-26: Add unit tests for tokenizer
+# 2026-01-27: Extract config into dataclass
