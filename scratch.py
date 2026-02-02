@@ -6,3 +6,4 @@
 # 2026-01-18: Fix gradient accumulation bug
 # 2026-01-23: Log validation metrics per epoch
 # 2026-01-26: Fix edge case in data preprocessing
+# 2026-02-02: Fix checkpoint save path
