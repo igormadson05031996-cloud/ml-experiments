@@ -10,3 +10,4 @@
 # 2026-01-20: Fix checkpoint save path
 # 2026-01-21: Fix checkpoint save path
 # 2026-01-23: Update dependencies
+# 2026-02-02: Fix off-by-one in batch sampler
