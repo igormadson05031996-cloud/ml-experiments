@@ -11,3 +11,4 @@
 # 2026-01-25: Add baseline evaluation script
 # 2026-01-26: Cache tokenised dataset to disk
 # 2026-01-27: Minor performance improvements
+# 2026-02-03: Bump numpy to latest stable
