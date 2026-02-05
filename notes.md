@@ -6,3 +6,4 @@
 # 2026-01-23: Add progress bar to training loop
 # 2026-01-26: Add unit tests for tokenizer
 # 2026-01-27: Extract config into dataclass
+# 2026-02-05: Reduce memory usage in forward pass
