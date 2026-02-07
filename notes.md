@@ -7,3 +7,4 @@
 # 2026-01-26: Add unit tests for tokenizer
 # 2026-01-27: Extract config into dataclass
 # 2026-02-05: Reduce memory usage in forward pass
+# 2026-02-07: Improve error handling in data loader
