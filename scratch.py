@@ -8,3 +8,4 @@
 # 2026-01-26: Fix edge case in data preprocessing
 # 2026-02-02: Fix checkpoint save path
 # 2026-02-06: Add early stopping to trainer
+# 2026-02-07: Add progress bar to training loop
