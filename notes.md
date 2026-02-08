@@ -9,3 +9,4 @@
 # 2026-02-05: Reduce memory usage in forward pass
 # 2026-02-07: Improve error handling in data loader
 # 2026-02-07: Simplify config loading
+# 2026-02-08: Refactor training loop for clarity
