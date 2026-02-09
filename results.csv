@@ -12,3 +12,4 @@
 # 2026-01-23: Update dependencies
 # 2026-02-02: Fix off-by-one in batch sampler
 # 2026-02-05: Add unit tests for tokenizer
+# 2026-02-09: Tune hyperparameters for better accuracy
