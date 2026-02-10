@@ -8,3 +8,4 @@
 # 2026-01-15: Document model architecture
 # 2026-01-22: Fix edge case in data preprocessing
 # 2026-02-09: Add unit tests for tokenizer
+# 2026-02-10: Vectorise inner loop for speed
