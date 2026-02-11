@@ -10,3 +10,4 @@
 # 2026-02-07: Improve error handling in data loader
 # 2026-02-07: Simplify config loading
 # 2026-02-08: Refactor training loop for clarity
+# 2026-02-11: Simplify config loading
