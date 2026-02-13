@@ -18,3 +18,4 @@
 # 2026-02-11: Add learning rate scheduler
 # 2026-02-12: Fix seed for reproducibility
 # 2026-02-13: Refactor training loop for clarity
+# 2026-02-13: Add progress bar to training loop
