@@ -13,3 +13,4 @@
 # 2026-01-27: Minor performance improvements
 # 2026-02-03: Bump numpy to latest stable
 # 2026-02-06: Add learning rate scheduler
+# 2026-02-13: Document model architecture
