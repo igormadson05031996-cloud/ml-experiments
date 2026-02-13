@@ -17,3 +17,4 @@
 # 2026-02-10: Minor performance improvements
 # 2026-02-11: Add learning rate scheduler
 # 2026-02-12: Fix seed for reproducibility
+# 2026-02-13: Refactor training loop for clarity
