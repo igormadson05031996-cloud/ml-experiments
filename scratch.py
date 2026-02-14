@@ -10,3 +10,4 @@
 # 2026-02-06: Add early stopping to trainer
 # 2026-02-07: Add progress bar to training loop
 # 2026-02-08: Switch to AdamW optimiser
+# 2026-02-14: Minor performance improvements
