@@ -14,3 +14,4 @@
 # 2026-02-03: Bump numpy to latest stable
 # 2026-02-06: Add learning rate scheduler
 # 2026-02-13: Document model architecture
+# 2026-02-14: Fix gradient accumulation bug
