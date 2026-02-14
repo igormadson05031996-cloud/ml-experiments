@@ -11,3 +11,4 @@
 # 2026-02-07: Simplify config loading
 # 2026-02-08: Refactor training loop for clarity
 # 2026-02-11: Simplify config loading
+# 2026-02-14: Bump numpy to latest stable
