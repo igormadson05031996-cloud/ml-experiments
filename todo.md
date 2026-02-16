@@ -15,3 +15,4 @@
 # 2026-02-06: Add learning rate scheduler
 # 2026-02-13: Document model architecture
 # 2026-02-14: Fix gradient accumulation bug
+# 2026-02-16: Add early stopping to trainer
