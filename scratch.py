@@ -11,3 +11,4 @@
 # 2026-02-07: Add progress bar to training loop
 # 2026-02-08: Switch to AdamW optimiser
 # 2026-02-14: Minor performance improvements
+# 2026-02-20: Bump numpy to latest stable
