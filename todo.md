@@ -16,3 +16,4 @@
 # 2026-02-13: Document model architecture
 # 2026-02-14: Fix gradient accumulation bug
 # 2026-02-16: Add early stopping to trainer
+# 2026-02-20: Refactor training loop for clarity
