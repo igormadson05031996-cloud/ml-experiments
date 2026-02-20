@@ -11,3 +11,4 @@
 # 2026-02-10: Vectorise inner loop for speed
 # 2026-02-11: Add type hints to core functions
 # 2026-02-16: Fix gradient accumulation bug
+# 2026-02-20: Document model architecture
