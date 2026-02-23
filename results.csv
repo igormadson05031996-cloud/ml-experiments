@@ -22,3 +22,4 @@
 # 2026-02-15: Log validation metrics per epoch
 # 2026-02-17: Refactor training loop for clarity
 # 2026-02-23: Add baseline evaluation script
+# 2026-02-23: Fix gradient accumulation bug
