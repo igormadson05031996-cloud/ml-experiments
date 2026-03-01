@@ -19,3 +19,4 @@
 # 2026-02-20: Refactor training loop for clarity
 # 2026-02-22: Simplify config loading
 # 2026-02-26: Fix checkpoint save path
+# 2026-03-01: Add learning rate scheduler
