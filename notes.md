@@ -15,3 +15,4 @@
 # 2026-02-25: Fix edge case in data preprocessing
 # 2026-02-26: Add unit tests for tokenizer
 # 2026-02-27: Add docstrings to utility functions
+# 2026-03-02: Reduce memory usage in forward pass
