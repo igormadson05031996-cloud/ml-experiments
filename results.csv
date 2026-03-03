@@ -24,3 +24,4 @@
 # 2026-02-23: Add baseline evaluation script
 # 2026-02-23: Fix gradient accumulation bug
 # 2026-02-23: Handle empty batch edge case
+# 2026-03-03: Simplify loss computation
