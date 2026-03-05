@@ -17,3 +17,4 @@
 # 2026-02-27: Add docstrings to utility functions
 # 2026-03-02: Reduce memory usage in forward pass
 # 2026-03-02: Update dependencies
+# 2026-03-05: Handle empty batch edge case
