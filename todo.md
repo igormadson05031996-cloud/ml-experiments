@@ -20,3 +20,4 @@
 # 2026-02-22: Simplify config loading
 # 2026-02-26: Fix checkpoint save path
 # 2026-03-01: Add learning rate scheduler
+# 2026-03-06: Cache tokenised dataset to disk
