@@ -18,3 +18,4 @@
 # 2026-03-02: Reduce memory usage in forward pass
 # 2026-03-02: Update dependencies
 # 2026-03-05: Handle empty batch edge case
+# 2026-03-07: Extract config into dataclass
