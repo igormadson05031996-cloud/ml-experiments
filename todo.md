@@ -22,3 +22,4 @@
 # 2026-03-01: Add learning rate scheduler
 # 2026-03-06: Cache tokenised dataset to disk
 # 2026-03-07: Handle empty batch edge case
+# 2026-03-08: Vectorise inner loop for speed
