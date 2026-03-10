@@ -20,3 +20,4 @@
 # 2026-03-05: Handle empty batch edge case
 # 2026-03-07: Extract config into dataclass
 # 2026-03-10: Bump numpy to latest stable
+# 2026-03-10: Handle empty batch edge case
