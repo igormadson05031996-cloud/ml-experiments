@@ -17,3 +17,4 @@
 # 2026-03-01: Log validation metrics per epoch
 # 2026-03-02: Fix off-by-one in batch sampler
 # 2026-03-03: Extract config into dataclass
+# 2026-03-11: Fix checkpoint save path
