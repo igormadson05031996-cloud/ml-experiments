@@ -25,3 +25,4 @@
 # 2026-03-08: Vectorise inner loop for speed
 # 2026-03-08: Fix edge case in data preprocessing
 # 2026-03-09: Fix gradient accumulation bug
+# 2026-03-11: Fix edge case in data preprocessing
