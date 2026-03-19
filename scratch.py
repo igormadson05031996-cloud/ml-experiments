@@ -16,3 +16,4 @@
 # 2026-03-06: Minor performance improvements
 # 2026-03-06: Add unit tests for tokenizer
 # 2026-03-13: Fix edge case in data preprocessing
+# 2026-03-19: Improve error handling in data loader
