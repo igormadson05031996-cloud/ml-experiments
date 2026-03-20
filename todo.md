@@ -30,3 +30,4 @@
 # 2026-03-13: Fix gradient accumulation bug
 # 2026-03-17: Add baseline evaluation script
 # 2026-03-19: Simplify config loading
+# 2026-03-20: Simplify config loading
