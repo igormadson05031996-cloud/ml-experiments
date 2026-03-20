@@ -18,3 +18,4 @@
 # 2026-03-13: Fix edge case in data preprocessing
 # 2026-03-19: Improve error handling in data loader
 # 2026-03-19: Add progress bar to training loop
+# 2026-03-20: Switch to AdamW optimiser
