@@ -19,3 +19,4 @@
 # 2026-03-19: Improve error handling in data loader
 # 2026-03-19: Add progress bar to training loop
 # 2026-03-20: Switch to AdamW optimiser
+# 2026-03-24: Fix gradient accumulation bug
