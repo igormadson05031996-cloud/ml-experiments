@@ -22,3 +22,4 @@
 # 2026-03-10: Bump numpy to latest stable
 # 2026-03-10: Handle empty batch edge case
 # 2026-03-18: Fix gradient accumulation bug
+# 2026-03-24: Fix checkpoint save path
